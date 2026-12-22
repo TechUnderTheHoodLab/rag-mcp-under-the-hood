@@ -1,0 +1,2673 @@
+{
+ "env": {
+  "machine": "arm64",
+  "fastembed": "0.10.0",
+  "onnxruntime": "1.32.0",
+  "tiktoken": "0.14.0",
+  "threads": 4,
+  "model": "BAAI/bge-small-en-v1.5"
+ },
+ "parse": {
+  "pages": 1145,
+  "units_by_line": 159727,
+  "units_by_paragraph": 54157,
+  "parse_s": 4.8,
+  "table_before": "relation size32 TBwith the default BLCKSZ of 8192 bytes",
+  "table_after": "relation size | 32 TB | with the default BLCKSZ of 8192 bytes |"
+ },
+ "subset": {
+  "pages": 260,
+  "gold_pages": 27,
+  "questions": 30,
+  "tokens": 423575
+ },
+ "strategies": [
+  {
+   "name": "fixed_1000",
+   "chunks": 2026,
+   "median_tok": 208,
+   "embed_s": 102.5,
+   "recall1": 0.133,
+   "recall5": 0.467,
+   "mrr10": 0.292,
+   "evidence_split": 0,
+   "top5_tokens_median": 1003,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": null,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": 7,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 2,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": null,
+     "top1": "how-parallel-query-works.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 2,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": 10,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 2,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "rules-views.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": null,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 4,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 2,
+     "top1": "runtime-config-locks.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 2,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 2,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "bloom.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": null,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": 5,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": 6,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterdatabase.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 3,
+     "top1": "sql-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "ddl-partitioning.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": 7,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": 4,
+     "top1": "runtime-config-logging.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 6,
+     "top1": "functions-info.html"
+    }
+   ]
+  },
+  {
+   "name": "fixed_1000_ov200",
+   "chunks": 2439,
+   "median_tok": 209,
+   "embed_s": 126.6,
+   "recall1": 0.3,
+   "recall5": 0.633,
+   "mrr10": 0.435,
+   "evidence_split": 0,
+   "top5_tokens_median": 1029,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": 3,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": 2,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 2,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 4,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": null,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 3,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 3,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 2,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 1,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "bloom.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 1,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": 5,
+     "top1": "planner-stats-security.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": 6,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 2,
+     "top1": "sql-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "ddl-partitioning.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": 9,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": 3,
+     "top1": "runtime-config-logging.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 1,
+     "top1": "functions-info.html"
+    }
+   ]
+  },
+  {
+   "name": "recursive_1000",
+   "chunks": 2380,
+   "median_tok": 179,
+   "embed_s": 90.6,
+   "recall1": 0.333,
+   "recall5": 0.5,
+   "mrr10": 0.404,
+   "evidence_split": 0,
+   "top5_tokens_median": 794,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": 3,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": 10,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": 5,
+     "top1": "how-parallel-query-works.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 1,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 1,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "rules-views.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": null,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 2,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 3,
+     "top1": "sql-select.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 6,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 1,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "bloom.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": null,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": null,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": null,
+     "top1": "runtime-config-vacuum.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 3,
+     "top1": "sql-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "ddl-partitioning.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": 6,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": 1,
+     "top1": "runtime-config-logging.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": null,
+     "top1": "functions-info.html"
+    }
+   ]
+  },
+  {
+   "name": "structure_1000_nohead",
+   "chunks": 2844,
+   "median_tok": 159,
+   "embed_s": 76.1,
+   "recall1": 0.3,
+   "recall5": 0.5,
+   "mrr10": 0.386,
+   "evidence_split": 0,
+   "top5_tokens_median": 679,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": 4,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": 10,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": 5,
+     "top1": "how-parallel-query-works.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 1,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": 10,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 1,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "rules-views.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": null,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 2,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 3,
+     "top1": "sql-select.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": null,
+     "top1": "sql-dropindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 4,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "bloom.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 1,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": 10,
+     "top1": "sql-dropindex.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": null,
+     "top1": "runtime-config-vacuum.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "sql-repack.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 9,
+     "top1": "contrib-dblink-get-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "ddl-partitioning.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": 7,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": 2,
+     "top1": "pgwaldump.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": null,
+     "top1": "functions-info.html"
+    }
+   ]
+  },
+  {
+   "name": "structure_1000",
+   "chunks": 2947,
+   "median_tok": 167,
+   "embed_s": 81.1,
+   "recall1": 0.3,
+   "recall5": 0.5,
+   "mrr10": 0.401,
+   "evidence_split": 0,
+   "top5_tokens_median": 763,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": 5,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "vacuumlo.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": 7,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 1,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": null,
+     "top1": "sql-vacuum.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 1,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "rules-views.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": 7,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 2,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 2,
+     "top1": "sql-select.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 6,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 2,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "runtime-config-statistics.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 1,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": null,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "sql-repack.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterserver.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 6,
+     "top1": "contrib-dblink-get-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "runtime-config-query.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": null,
+     "top1": "spi-spi-palloc.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": 2,
+     "top1": "runtime-config-statistics.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 5,
+     "top1": "functions-info.html"
+    }
+   ]
+  },
+  {
+   "name": "semantic_1000",
+   "chunks": 2945,
+   "median_tok": 163,
+   "embed_s": 172.0,
+   "recall1": 0.2,
+   "recall5": 0.433,
+   "mrr10": 0.299,
+   "evidence_split": 0,
+   "top5_tokens_median": 795,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": null,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 4,
+     "top1": "storage-toast.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": 6,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 1,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 2,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 9,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "rules-views.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": null,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 4,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 4,
+     "top1": "sql-select.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": null,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 3,
+     "top1": "app-pgrestore.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "bloom.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 2,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": 8,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": null,
+     "top1": "runtime-config-vacuum.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 7,
+     "top1": "contrib-dblink-get-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "ddl-partitioning.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": 1,
+     "top1": "runtime-config-query.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": null,
+     "top1": "runtime-config-logging.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 3,
+     "top1": "plperl-under-the-hood.html"
+    }
+   ]
+  },
+  {
+   "name": "parent_child_300_2000",
+   "chunks": 10239,
+   "median_tok": 55,
+   "embed_s": 97.4,
+   "recall1": 0.167,
+   "recall5": 0.6,
+   "mrr10": 0.315,
+   "evidence_split": 0,
+   "top5_tokens_median": 1560,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": 4,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 3,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "vacuumlo.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": 5,
+     "top1": "how-parallel-query-works.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 2,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 1,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": 3,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 3,
+     "top1": "installation-platform-notes.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 2,
+     "top1": "sql-select.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": null,
+     "top1": "sql-reindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 5,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "parallel-query.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 9,
+     "top1": "pgstatstatements.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": null,
+     "top1": "sql-select.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": 4,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "sql-repack.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterserver.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 2,
+     "top1": "sql-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": 5,
+     "top1": "ddl-partitioning.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 4,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": null,
+     "top1": "runtime-config-wal.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 2,
+     "top1": "runtime-config-developer.html"
+    }
+   ]
+  }
+ ],
+ "size_sweep": [
+  {
+   "name": "structure_250",
+   "chunks": 11959,
+   "median_tok": 49,
+   "embed_s": 102.4,
+   "recall1": 0.1,
+   "recall5": 0.233,
+   "mrr10": 0.165,
+   "evidence_split": 0,
+   "top5_tokens_median": 189,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": null,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 8,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "vacuumlo.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 2,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": null,
+     "top1": "how-parallel-query-works.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 3,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": null,
+     "top1": "sql-vacuum.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 1,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "runtime-config-vacuum.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 6,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": null,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 8,
+     "top1": "runtime-config-connection.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 3,
+     "top1": "sql-select.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": null,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": null,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "parallel-query.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 8,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": null,
+     "top1": "runtime-config-locks.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "sql-repack.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterserver.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": null,
+     "top1": "sql-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "ddl-partitioning.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 4,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": null,
+     "top1": "runtime-config-statistics.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": null,
+     "top1": "libpq-async.html"
+    }
+   ]
+  },
+  {
+   "name": "structure_500",
+   "chunks": 5762,
+   "median_tok": 91,
+   "embed_s": 87.3,
+   "recall1": 0.167,
+   "recall5": 0.333,
+   "mrr10": 0.251,
+   "evidence_split": 0,
+   "top5_tokens_median": 392,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": null,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 2,
+     "top1": "largeobjects.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "vacuumlo.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": 9,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 2,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 1,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": 6,
+     "top1": "sql-vacuum.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 2,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 9,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "rules-views.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": 9,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 1,
+     "top1": "runtime-config-connection.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 1,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": null,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 5,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "runtime-config-statistics.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": null,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": null,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "sql-repack.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterdatabase.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": null,
+     "top1": "contrib-dblink-get-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "runtime-config-query.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": null,
+     "top1": "runtime-config-wal.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 3,
+     "top1": "functions-info.html"
+    }
+   ]
+  },
+  {
+   "name": "structure_1000",
+   "chunks": 2947,
+   "median_tok": 167,
+   "embed_s": 0.0,
+   "recall1": 0.3,
+   "recall5": 0.5,
+   "mrr10": 0.401,
+   "evidence_split": 0,
+   "top5_tokens_median": 763,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": 5,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "vacuumlo.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": 7,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 1,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": null,
+     "top1": "sql-vacuum.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 1,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "rules-views.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": 7,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 2,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 2,
+     "top1": "sql-select.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 6,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 2,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "runtime-config-statistics.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 1,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": null,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "sql-repack.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterserver.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 6,
+     "top1": "contrib-dblink-get-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "runtime-config-query.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": null,
+     "top1": "spi-spi-palloc.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": 2,
+     "top1": "runtime-config-statistics.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 5,
+     "top1": "functions-info.html"
+    }
+   ]
+  },
+  {
+   "name": "structure_2000",
+   "chunks": 1756,
+   "median_tok": 273,
+   "embed_s": 75.1,
+   "recall1": 0.3,
+   "recall5": 0.5,
+   "mrr10": 0.405,
+   "evidence_split": 0,
+   "top5_tokens_median": 1330,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": 1,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "vacuumlo.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": 10,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": 9,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 2,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 7,
+     "top1": "sql-rollback.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": 2,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 4,
+     "top1": "different-replication-solutions.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 1,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 6,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 3,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "runtime-config-statistics.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 7,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": 6,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "sql-repack.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterserver.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 4,
+     "top1": "contrib-dblink-get-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "pgplanadvice.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": null,
+     "top1": "spi-spi-palloc.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": 1,
+     "top1": "runtime-config-logging.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 2,
+     "top1": "ecpg-sql-whenever.html"
+    }
+   ]
+  },
+  {
+   "name": "structure_4000",
+   "chunks": 1280,
+   "median_tok": 189,
+   "embed_s": 59.0,
+   "recall1": 0.267,
+   "recall5": 0.633,
+   "mrr10": 0.396,
+   "evidence_split": 0,
+   "top5_tokens_median": 2371,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": 1,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "vacuumlo.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": 2,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": 5,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 1,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": null,
+     "top1": "sql-vacuum.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 3,
+     "top1": "sql-rollback.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 10,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": 1,
+     "top1": "runtime-config-wal.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 2,
+     "top1": "different-replication-solutions.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 3,
+     "top1": "runtime-config-locks.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 4,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 3,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "runtime-config-statistics.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 3,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": 2,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": 4,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "sql-repack.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterserver.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 4,
+     "top1": "contrib-dblink-get-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "runtime-config-query.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": null,
+     "top1": "spi-spi-palloc.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": null,
+     "top1": "runtime-config-statistics.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": null,
+     "top1": "ecpg-sql-whenever.html"
+    }
+   ]
+  }
+ ],
+ "overlap_sweep": [
+  {
+   "name": "fixed_1000_ov0",
+   "chunks": 2026,
+   "median_tok": 208,
+   "embed_s": 77.2,
+   "recall1": 0.133,
+   "recall5": 0.467,
+   "mrr10": 0.292,
+   "evidence_split": 0,
+   "top5_tokens_median": 1003,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": null,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": 7,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 2,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": null,
+     "top1": "how-parallel-query-works.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 2,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": 10,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 2,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "rules-views.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": null,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 4,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 2,
+     "top1": "runtime-config-locks.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 2,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 2,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "bloom.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": null,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": 5,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": 6,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterdatabase.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 3,
+     "top1": "sql-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "ddl-partitioning.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": 7,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": 4,
+     "top1": "runtime-config-logging.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 6,
+     "top1": "functions-info.html"
+    }
+   ]
+  },
+  {
+   "name": "fixed_1000_ov100",
+   "chunks": 2208,
+   "median_tok": 208,
+   "embed_s": 86.8,
+   "recall1": 0.233,
+   "recall5": 0.467,
+   "mrr10": 0.322,
+   "evidence_split": 0,
+   "top5_tokens_median": 1032,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": null,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 2,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 1,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": 4,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 7,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 5,
+     "top1": "storage-toast.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": null,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 3,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 10,
+     "top1": "runtime-config-locks.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 1,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 1,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "bloom.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 9,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": 5,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterdatabase.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 3,
+     "top1": "sql-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "ddl-partitioning.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 2,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": 1,
+     "top1": "runtime-config-query.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": null,
+     "top1": "runtime-config-logging.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": null,
+     "top1": "functions-info.html"
+    }
+   ]
+  },
+  {
+   "name": "fixed_1000_ov200",
+   "chunks": 2439,
+   "median_tok": 209,
+   "embed_s": 0.0,
+   "recall1": 0.3,
+   "recall5": 0.633,
+   "mrr10": 0.435,
+   "evidence_split": 0,
+   "top5_tokens_median": 1029,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": 3,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": 2,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 2,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 4,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": null,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 3,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 3,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 2,
+     "top1": "sql-createindex.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 1,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "bloom.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 1,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": 5,
+     "top1": "planner-stats-security.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": 6,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 2,
+     "top1": "sql-notify.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "ddl-partitioning.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": 9,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": 3,
+     "top1": "runtime-config-logging.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 1,
+     "top1": "functions-info.html"
+    }
+   ]
+  },
+  {
+   "name": "fixed_1000_ov400",
+   "chunks": 3126,
+   "median_tok": 210,
+   "embed_s": 121.6,
+   "recall1": 0.3,
+   "recall5": 0.633,
+   "mrr10": 0.423,
+   "evidence_split": 0,
+   "top5_tokens_median": 1034,
+   "rows": [
+    {
+     "q": "How do I make a standby server take over as the new primary?",
+     "rank": 4,
+     "top1": "warm-standby-failover.html"
+    },
+    {
+     "q": "What is the biggest table PostgreSQL can store?",
+     "rank": 1,
+     "top1": "limits.html"
+    },
+    {
+     "q": "How can I automatically kill queries that run for too long?",
+     "rank": null,
+     "top1": "hot-standby.html"
+    },
+    {
+     "q": "How often does autovacuum wake up to check tables?",
+     "rank": 2,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How is jsonb stored differently from json?",
+     "rank": 1,
+     "top1": "datatype-json.html"
+    },
+    {
+     "q": "How can several workers take jobs from a queue table without waiting on each other?",
+     "rank": null,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What error do I get when two serializable transactions conflict?",
+     "rank": 1,
+     "top1": "transaction-iso.html"
+    },
+    {
+     "q": "Why does VACUUM FULL block my application?",
+     "rank": 3,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "What kind of table is a BRIN index good for?",
+     "rank": 1,
+     "top1": "brin.html"
+    },
+    {
+     "q": "How do I generate a random UUID in SQL?",
+     "rank": 1,
+     "top1": "functions-uuid.html"
+    },
+    {
+     "q": "How do I close sessions that sit idle inside an open transaction?",
+     "rank": 1,
+     "top1": "runtime-config-client.html"
+    },
+    {
+     "q": "When does PostgreSQL move large values out of the table row?",
+     "rank": null,
+     "top1": "rules-views.html"
+    },
+    {
+     "q": "How much memory can a sort use before it spills to disk?",
+     "rank": 4,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "How often does the server write a checkpoint?",
+     "rank": null,
+     "top1": "wal-configuration.html"
+    },
+    {
+     "q": "How many clients can be connected at the same time?",
+     "rank": 6,
+     "top1": "tutorial-arch.html"
+    },
+    {
+     "q": "How do I stop a statement from waiting forever for a lock?",
+     "rank": 2,
+     "top1": "runtime-config-locks.html"
+    },
+    {
+     "q": "How can I add an index to a busy table without blocking writes?",
+     "rank": 3,
+     "top1": "indexes-partial.html"
+    },
+    {
+     "q": "Which tool exports a single database to a file?",
+     "rank": 1,
+     "top1": "app-pgdump.html"
+    },
+    {
+     "q": "How can I find which queries take the most total time?",
+     "rank": null,
+     "top1": "bloom.html"
+    },
+    {
+     "q": "How do I see the real time spent in each step of a query plan?",
+     "rank": 3,
+     "top1": "sql-explain.html"
+    },
+    {
+     "q": "How do I limit which rows each user is allowed to see?",
+     "rank": 5,
+     "top1": "ddl-rowsecurity.html"
+    },
+    {
+     "q": "Why must old transaction IDs be frozen by vacuum?",
+     "rank": null,
+     "top1": "routine-vacuuming.html"
+    },
+    {
+     "q": "How do I move to a new major version without dump and restore?",
+     "rank": null,
+     "top1": "pgupgrade.html"
+    },
+    {
+     "q": "How do I copy changes of only some tables to another server?",
+     "rank": null,
+     "top1": "sql-alterdatabase.html"
+    },
+    {
+     "q": "How can my application get a message when something changes in the database?",
+     "rank": 3,
+     "top1": "protocol-changes.html"
+    },
+    {
+     "q": "How does the planner skip partitions it does not need?",
+     "rank": null,
+     "top1": "runtime-config-query.html"
+    },
+    {
+     "q": "How much RAM should I give to shared_buffers?",
+     "rank": 1,
+     "top1": "runtime-config-resource.html"
+    },
+    {
+     "q": "What does effective_cache_size change?",
+     "rank": 1,
+     "top1": "runtime-config-query.html"
+    },
+    {
+     "q": "How do I log only the slow queries?",
+     "rank": null,
+     "top1": "runtime-config-logging.html"
+    },
+    {
+     "q": "How do I find which session is blocking another one?",
+     "rank": 2,
+     "top1": "runtime-config-logging.html"
+    }
+   ]
+  }
+ ],
+ "incremental": {
+  "edit": "insert one sentence at the top of routine-vacuuming.html",
+  "changed": {
+   "fixed_1000": {
+    "changed": 43,
+    "total": 43
+   },
+   "recursive_1000": {
+    "changed": 2,
+    "total": 54
+   },
+   "structure_1000": {
+    "changed": 1,
+    "total": 60
+   }
+  },
+  "corpus_chunks": 11206,
+  "hash_all_ms": 9.6,
+  "unique_hashes": 11204,
+  "duplicate_bodies": 50,
+  "top_duplicates": [
+   [
+    "Robert Haas <rhaas@postgresql.org>",
+    6
+   ],
+   [
+    "The environment variable PG_COLOR specifies whether to use color in diagnostic messages. P",
+    4
+   ],
+   [
+    "pg_basebackup",
+    4
+   ]
+  ]
+ }
+}

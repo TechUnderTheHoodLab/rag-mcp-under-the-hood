@@ -1,0 +1,681 @@
+{
+ "env": {
+  "fastembed": "0.10.0",
+  "rank_bm25": "0.2.2",
+  "numpy": "2.5.5",
+  "threads": 4,
+  "reranker": "Xenova/ms-marco-MiniLM-L-6-v2"
+ },
+ "corpus": {
+  "chunks": 2947,
+  "questions": 30,
+  "exact": 6,
+  "paraphrase": 24
+ },
+ "rerank": [
+  {
+   "top_n": 10,
+   "ms_median": 84.6,
+   "recall1": 0.333,
+   "recall5": 0.567,
+   "mrr10": 0.432,
+   "ndcg10": 0.481
+  },
+  {
+   "top_n": 20,
+   "ms_median": 154.9,
+   "recall1": 0.333,
+   "recall5": 0.567,
+   "mrr10": 0.428,
+   "ndcg10": 0.492
+  },
+  {
+   "top_n": 50,
+   "ms_median": 362.1,
+   "recall1": 0.367,
+   "recall5": 0.6,
+   "mrr10": 0.456,
+   "ndcg10": 0.521
+  }
+ ],
+ "methods": {
+  "bm25": {
+   "all": {
+    "recall1": 0.267,
+    "recall5": 0.433,
+    "mrr10": 0.344,
+    "ndcg10": 0.375
+   },
+   "exact": {
+    "recall1": 0.5,
+    "recall5": 0.667,
+    "mrr10": 0.583,
+    "ndcg10": 0.605
+   },
+   "paraphrase": {
+    "recall1": 0.208,
+    "recall5": 0.375,
+    "mrr10": 0.285,
+    "ndcg10": 0.317
+   },
+   "ranks": [
+    null,
+    null,
+    null,
+    null,
+    1,
+    2,
+    6,
+    null,
+    2,
+    1,
+    1,
+    1,
+    1,
+    null,
+    null,
+    3,
+    null,
+    1,
+    null,
+    null,
+    null,
+    null,
+    1,
+    null,
+    null,
+    2,
+    1,
+    null,
+    null,
+    3
+   ]
+  },
+  "vector": {
+   "all": {
+    "recall1": 0.3,
+    "recall5": 0.5,
+    "mrr10": 0.401,
+    "ndcg10": 0.456
+   },
+   "exact": {
+    "recall1": 0.667,
+    "recall5": 0.667,
+    "mrr10": 0.667,
+    "ndcg10": 0.667
+   },
+   "paraphrase": {
+    "recall1": 0.208,
+    "recall5": 0.458,
+    "mrr10": 0.334,
+    "ndcg10": 0.403
+   },
+   "ranks": [
+    5,
+    1,
+    null,
+    null,
+    1,
+    7,
+    1,
+    null,
+    1,
+    1,
+    1,
+    null,
+    1,
+    7,
+    2,
+    2,
+    6,
+    2,
+    null,
+    1,
+    null,
+    null,
+    null,
+    null,
+    6,
+    null,
+    1,
+    null,
+    2,
+    5
+   ]
+  },
+  "hybrid": {
+   "all": {
+    "recall1": 0.233,
+    "recall5": 0.5,
+    "mrr10": 0.35,
+    "ndcg10": 0.417
+   },
+   "exact": {
+    "recall1": 0.667,
+    "recall5": 0.667,
+    "mrr10": 0.69,
+    "ndcg10": 0.722
+   },
+   "paraphrase": {
+    "recall1": 0.125,
+    "recall5": 0.458,
+    "mrr10": 0.265,
+    "ndcg10": 0.341
+   },
+   "ranks": [
+    null,
+    9,
+    null,
+    null,
+    1,
+    2,
+    3,
+    7,
+    1,
+    1,
+    1,
+    null,
+    1,
+    null,
+    null,
+    2,
+    5,
+    1,
+    null,
+    3,
+    3,
+    null,
+    null,
+    null,
+    6,
+    8,
+    1,
+    null,
+    4,
+    2
+   ]
+  },
+  "rerank10": {
+   "all": {
+    "recall1": 0.333,
+    "recall5": 0.567,
+    "mrr10": 0.432,
+    "ndcg10": 0.481
+   },
+   "exact": {
+    "recall1": 0.667,
+    "recall5": 0.833,
+    "mrr10": 0.708,
+    "ndcg10": 0.738
+   },
+   "paraphrase": {
+    "recall1": 0.25,
+    "recall5": 0.5,
+    "mrr10": 0.362,
+    "ndcg10": 0.416
+   },
+   "ranks": [
+    null,
+    3,
+    null,
+    null,
+    1,
+    1,
+    1,
+    4,
+    1,
+    1,
+    1,
+    null,
+    1,
+    null,
+    null,
+    2,
+    6,
+    1,
+    null,
+    2,
+    6,
+    null,
+    null,
+    null,
+    5,
+    2,
+    1,
+    null,
+    1,
+    3
+   ]
+  },
+  "rerank20": {
+   "all": {
+    "recall1": 0.333,
+    "recall5": 0.567,
+    "mrr10": 0.428,
+    "ndcg10": 0.492
+   },
+   "exact": {
+    "recall1": 0.667,
+    "recall5": 0.833,
+    "mrr10": 0.708,
+    "ndcg10": 0.738
+   },
+   "paraphrase": {
+    "recall1": 0.25,
+    "recall5": 0.5,
+    "mrr10": 0.357,
+    "ndcg10": 0.43
+   },
+   "ranks": [
+    9,
+    5,
+    null,
+    null,
+    1,
+    1,
+    1,
+    4,
+    1,
+    1,
+    1,
+    null,
+    1,
+    null,
+    3,
+    2,
+    6,
+    1,
+    null,
+    3,
+    8,
+    null,
+    null,
+    null,
+    7,
+    3,
+    1,
+    null,
+    1,
+    3
+   ]
+  },
+  "rerank50": {
+   "all": {
+    "recall1": 0.367,
+    "recall5": 0.6,
+    "mrr10": 0.456,
+    "ndcg10": 0.521
+   },
+   "exact": {
+    "recall1": 0.667,
+    "recall5": 0.833,
+    "mrr10": 0.708,
+    "ndcg10": 0.738
+   },
+   "paraphrase": {
+    "recall1": 0.292,
+    "recall5": 0.542,
+    "mrr10": 0.394,
+    "ndcg10": 0.467
+   },
+   "ranks": [
+    null,
+    5,
+    null,
+    6,
+    1,
+    1,
+    1,
+    4,
+    1,
+    1,
+    1,
+    null,
+    1,
+    9,
+    3,
+    2,
+    6,
+    1,
+    null,
+    5,
+    10,
+    null,
+    1,
+    null,
+    null,
+    3,
+    1,
+    null,
+    1,
+    3
+   ]
+  }
+ },
+ "latency_ms": {
+  "bm25_per_query": 3.5
+ },
+ "k1_sweep": [
+  {
+   "k1": 0.5,
+   "recall1": 0.267,
+   "recall5": 0.467,
+   "mrr10": 0.34,
+   "ndcg10": 0.372
+  },
+  {
+   "k1": 0.9,
+   "recall1": 0.267,
+   "recall5": 0.467,
+   "mrr10": 0.349,
+   "ndcg10": 0.386
+  },
+  {
+   "k1": 1.2,
+   "recall1": 0.267,
+   "recall5": 0.433,
+   "mrr10": 0.344,
+   "ndcg10": 0.375
+  },
+  {
+   "k1": 1.5,
+   "recall1": 0.267,
+   "recall5": 0.433,
+   "mrr10": 0.344,
+   "ndcg10": 0.375
+  },
+  {
+   "k1": 2.0,
+   "recall1": 0.267,
+   "recall5": 0.433,
+   "mrr10": 0.339,
+   "ndcg10": 0.371
+  },
+  {
+   "k1": 3.0,
+   "recall1": 0.3,
+   "recall5": 0.433,
+   "mrr10": 0.344,
+   "ndcg10": 0.373
+  }
+ ],
+ "b_sweep": [
+  {
+   "b": 0.0,
+   "recall1": 0.267,
+   "recall5": 0.433,
+   "mrr10": 0.357,
+   "ndcg10": 0.399
+  },
+  {
+   "b": 0.25,
+   "recall1": 0.267,
+   "recall5": 0.467,
+   "mrr10": 0.354,
+   "ndcg10": 0.39
+  },
+  {
+   "b": 0.5,
+   "recall1": 0.233,
+   "recall5": 0.433,
+   "mrr10": 0.333,
+   "ndcg10": 0.366
+  },
+  {
+   "b": 0.75,
+   "recall1": 0.267,
+   "recall5": 0.433,
+   "mrr10": 0.344,
+   "ndcg10": 0.375
+  },
+  {
+   "b": 1.0,
+   "recall1": 0.267,
+   "recall5": 0.433,
+   "mrr10": 0.338,
+   "ndcg10": 0.37
+  }
+ ],
+ "rrf_k_sweep": [
+  {
+   "k": 1,
+   "recall1": 0.333,
+   "recall5": 0.6,
+   "mrr10": 0.443,
+   "ndcg10": 0.504
+  },
+  {
+   "k": 10,
+   "recall1": 0.233,
+   "recall5": 0.567,
+   "mrr10": 0.384,
+   "ndcg10": 0.474
+  },
+  {
+   "k": 60,
+   "recall1": 0.233,
+   "recall5": 0.5,
+   "mrr10": 0.35,
+   "ndcg10": 0.417
+  },
+  {
+   "k": 100,
+   "recall1": 0.233,
+   "recall5": 0.5,
+   "mrr10": 0.349,
+   "ndcg10": 0.417
+  }
+ ],
+ "examples": [
+  {
+   "q": "How do I make a standby server take over as the new primary?",
+   "bm25": null,
+   "vector": 5,
+   "hybrid": null,
+   "rerank20": 9
+  },
+  {
+   "q": "What is the biggest table PostgreSQL can store?",
+   "bm25": null,
+   "vector": 1,
+   "hybrid": 9,
+   "rerank20": 5
+  },
+  {
+   "q": "How can I automatically kill queries that run for too long?",
+   "bm25": null,
+   "vector": null,
+   "hybrid": null,
+   "rerank20": null
+  },
+  {
+   "q": "How often does autovacuum wake up to check tables?",
+   "bm25": null,
+   "vector": null,
+   "hybrid": null,
+   "rerank20": null
+  },
+  {
+   "q": "How is jsonb stored differently from json?",
+   "bm25": 1,
+   "vector": 1,
+   "hybrid": 1,
+   "rerank20": 1
+  },
+  {
+   "q": "How can several workers take jobs from a queue table without waiting on each other?",
+   "bm25": 2,
+   "vector": 7,
+   "hybrid": 2,
+   "rerank20": 1
+  },
+  {
+   "q": "What error do I get when two serializable transactions conflict?",
+   "bm25": 6,
+   "vector": 1,
+   "hybrid": 3,
+   "rerank20": 1
+  },
+  {
+   "q": "Why does VACUUM FULL block my application?",
+   "bm25": null,
+   "vector": null,
+   "hybrid": 7,
+   "rerank20": 4
+  },
+  {
+   "q": "What kind of table is a BRIN index good for?",
+   "bm25": 2,
+   "vector": 1,
+   "hybrid": 1,
+   "rerank20": 1
+  },
+  {
+   "q": "How do I generate a random UUID in SQL?",
+   "bm25": 1,
+   "vector": 1,
+   "hybrid": 1,
+   "rerank20": 1
+  },
+  {
+   "q": "How do I close sessions that sit idle inside an open transaction?",
+   "bm25": 1,
+   "vector": 1,
+   "hybrid": 1,
+   "rerank20": 1
+  },
+  {
+   "q": "When does PostgreSQL move large values out of the table row?",
+   "bm25": 1,
+   "vector": null,
+   "hybrid": null,
+   "rerank20": null
+  },
+  {
+   "q": "How much memory can a sort use before it spills to disk?",
+   "bm25": 1,
+   "vector": 1,
+   "hybrid": 1,
+   "rerank20": 1
+  },
+  {
+   "q": "How often does the server write a checkpoint?",
+   "bm25": null,
+   "vector": 7,
+   "hybrid": null,
+   "rerank20": null
+  },
+  {
+   "q": "How many clients can be connected at the same time?",
+   "bm25": null,
+   "vector": 2,
+   "hybrid": null,
+   "rerank20": 3
+  },
+  {
+   "q": "How do I stop a statement from waiting forever for a lock?",
+   "bm25": 3,
+   "vector": 2,
+   "hybrid": 2,
+   "rerank20": 2
+  },
+  {
+   "q": "How can I add an index to a busy table without blocking writes?",
+   "bm25": null,
+   "vector": 6,
+   "hybrid": 5,
+   "rerank20": 6
+  },
+  {
+   "q": "Which tool exports a single database to a file?",
+   "bm25": 1,
+   "vector": 2,
+   "hybrid": 1,
+   "rerank20": 1
+  },
+  {
+   "q": "How can I find which queries take the most total time?",
+   "bm25": null,
+   "vector": null,
+   "hybrid": null,
+   "rerank20": null
+  },
+  {
+   "q": "How do I see the real time spent in each step of a query plan?",
+   "bm25": null,
+   "vector": 1,
+   "hybrid": 3,
+   "rerank20": 3
+  },
+  {
+   "q": "How do I limit which rows each user is allowed to see?",
+   "bm25": null,
+   "vector": null,
+   "hybrid": 3,
+   "rerank20": 8
+  },
+  {
+   "q": "Why must old transaction IDs be frozen by vacuum?",
+   "bm25": null,
+   "vector": null,
+   "hybrid": null,
+   "rerank20": null
+  },
+  {
+   "q": "How do I move to a new major version without dump and restore?",
+   "bm25": 1,
+   "vector": null,
+   "hybrid": null,
+   "rerank20": null
+  },
+  {
+   "q": "How do I copy changes of only some tables to another server?",
+   "bm25": null,
+   "vector": null,
+   "hybrid": null,
+   "rerank20": null
+  },
+  {
+   "q": "How can my application get a message when something changes in the database?",
+   "bm25": null,
+   "vector": 6,
+   "hybrid": 6,
+   "rerank20": 7
+  },
+  {
+   "q": "How does the planner skip partitions it does not need?",
+   "bm25": 2,
+   "vector": null,
+   "hybrid": 8,
+   "rerank20": 3
+  },
+  {
+   "q": "How much RAM should I give to shared_buffers?",
+   "bm25": 1,
+   "vector": 1,
+   "hybrid": 1,
+   "rerank20": 1
+  },
+  {
+   "q": "What does effective_cache_size change?",
+   "bm25": null,
+   "vector": null,
+   "hybrid": null,
+   "rerank20": null
+  },
+  {
+   "q": "How do I log only the slow queries?",
+   "bm25": null,
+   "vector": 2,
+   "hybrid": 4,
+   "rerank20": 1
+  },
+  {
+   "q": "How do I find which session is blocking another one?",
+   "bm25": 3,
+   "vector": 5,
+   "hybrid": 2,
+   "rerank20": 3
+  }
+ ]
+}

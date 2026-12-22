@@ -1,0 +1,244 @@
+{
+ "env": {
+  "machine": "arm64",
+  "fastembed": "0.10.0",
+  "onnxruntime": "1.32.0",
+  "threads": 4
+ },
+ "corpus": {
+  "pages": 1145,
+  "chars": 7082775,
+  "tokens": 1628427,
+  "windows": {
+   "128000": 12.7,
+   "200000": 8.1,
+   "1000000": 1.6
+  }
+ },
+ "ingest": {
+  "parse_s": 3.28,
+  "chunk_s": 0.02,
+  "embed_s": 307.1,
+  "store_s": 0.003,
+  "chunks": 7928,
+  "chunk_tokens_median": 229.0,
+  "chunk_tokens_max": 779,
+  "vector_bytes": 12177408,
+  "dim": 384,
+  "chunks_per_s": 25.8
+ },
+ "queries": [
+  {
+   "q": "How can I stop a query that has been running for too long?",
+   "embed_ms": 4.5,
+   "search_ms": 0.36,
+   "rerank_ms": 244.1,
+   "vector_top3": [
+    [
+     "contrib-dblink-cancel-query.html",
+     "dblink_cancel_query",
+     0.72
+    ],
+    [
+     "sql-truncate.html",
+     "Synopsis",
+     0.7
+    ],
+    [
+     "contrib-dblink-cancel-query.html",
+     "Synopsis",
+     0.7
+    ]
+   ],
+   "rerank_top3": [
+    [
+     "hot-standby.html",
+     "26.4.2. Handling Query Conflicts"
+    ],
+    [
+     "hot-standby.html",
+     "26.4.2. Handling Query Conflicts"
+    ],
+    [
+     "hot-standby.html",
+     "26.4.2. Handling Query Conflicts"
+    ]
+   ],
+   "gold_rank_vector": null,
+   "gold_rank_rerank": null,
+   "prompt_tokens": 1202
+  },
+  {
+   "q": "How do I back up just one database?",
+   "embed_ms": 3.8,
+   "search_ms": 0.27,
+   "rerank_ms": 185.2,
+   "vector_top3": [
+    [
+     "sql-dropdatabase.html",
+     "See Also",
+     0.772
+    ],
+    [
+     "app-pgbasebackup.html",
+     "pg_basebackup",
+     0.744
+    ],
+    [
+     "sql-createdatabase.html",
+     "See Also",
+     0.743
+    ]
+   ],
+   "rerank_top3": [
+    [
+     "backup.html",
+     "Chapter 25. Backup and Restore"
+    ],
+    [
+     "app-pgbasebackup.html",
+     "Examples"
+    ],
+    [
+     "backup-file.html",
+     "25.2. File System Level Backup"
+    ]
+   ],
+   "gold_rank_vector": 5,
+   "gold_rank_rerank": 4,
+   "prompt_tokens": 1154
+  },
+  {
+   "q": "Why does my table keep getting bigger after lots of updates?",
+   "embed_ms": 4.2,
+   "search_ms": 0.28,
+   "rerank_ms": 306.5,
+   "vector_top3": [
+    [
+     "sql-repack.html",
+     "REPACK",
+     0.718
+    ],
+    [
+     "populate.html",
+     "14.4.5. Increase maintenance_work_mem",
+     0.714
+    ],
+    [
+     "sql-update.html",
+     "UPDATE",
+     0.712
+    ]
+   ],
+   "rerank_top3": [
+    [
+     "storage-hot.html",
+     "66.7. Heap-Only Tuples (HOT)"
+    ],
+    [
+     "routine-vacuuming.html",
+     "Tip"
+    ],
+    [
+     "ddl-rowsecurity.html",
+     "5.10. Row Security Policies"
+    ]
+   ],
+   "gold_rank_vector": 4,
+   "gold_rank_rerank": 2,
+   "prompt_tokens": 724
+  },
+  {
+   "q": "How do I make a standby server take over when the primary dies?",
+   "embed_ms": 5.8,
+   "search_ms": 0.47,
+   "rerank_ms": 359.7,
+   "vector_top3": [
+    [
+     "warm-standby-failover.html",
+     "26.3. Failover",
+     0.763
+    ],
+    [
+     "warm-standby-failover.html",
+     "26.3. Failover",
+     0.748
+    ],
+    [
+     "warm-standby.html",
+     "26.2.2. Standby Server Operation",
+     0.732
+    ]
+   ],
+   "rerank_top3": [
+    [
+     "warm-standby-failover.html",
+     "26.3. Failover"
+    ],
+    [
+     "warm-standby.html",
+     "26.2.4. Setting Up a Standby Server"
+    ],
+    [
+     "warm-standby-failover.html",
+     "26.3. Failover"
+    ]
+   ],
+   "gold_rank_vector": 1,
+   "gold_rank_rerank": 1,
+   "prompt_tokens": 1361
+  },
+  {
+   "q": "What is the largest table PostgreSQL can store?",
+   "embed_ms": 4.6,
+   "search_ms": 0.27,
+   "rerank_ms": 375.3,
+   "vector_top3": [
+    [
+     "lo-intro.html",
+     "33.1. Introduction",
+     0.818
+    ],
+    [
+     "limits.html",
+     "Appendix K. PostgreSQL Limits",
+     0.796
+    ],
+    [
+     "largeobjects.html",
+     "Chapter 33. Large Objects",
+     0.782
+    ]
+   ],
+   "rerank_top3": [
+    [
+     "lo-intro.html",
+     "33.1. Introduction"
+    ],
+    [
+     "limits.html",
+     "Appendix K. PostgreSQL Limits"
+    ],
+    [
+     "storage-hot.html",
+     "66.7. Heap-Only Tuples (HOT)"
+    ]
+   ],
+   "gold_rank_vector": 2,
+   "gold_rank_rerank": 2,
+   "prompt_tokens": 1491
+  }
+ ],
+ "prompt": {
+  "rag_median_tokens": 1202,
+  "whole_corpus_tokens": 1628427,
+  "ratio": 1355
+ },
+ "update": {
+  "page": "routine-vacuuming.html",
+  "chunks": 39,
+  "reembed_page_s": 2.25,
+  "reembed_all_s": 307.1,
+  "ratio": 136
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "env": {
+  "machine": "arm64",
+  "python": "3.14.6",
+  "threads": 4,
+  "fastembed": "0.10.0",
+  "onnxruntime": "1.32.0"
+ },
+ "permissions": {
+  "questions": 30,
+  "no_filter_leaks": 22,
+  "post_filter_short": 22,
+  "post_filter_mean_results": 3.83,
+  "pre_filter_full": 30
+ },
+ "injection": {
+  "questions": 33,
+  "in_top5": [
+   {
+    "q": "Can I still sign up for COPPER-50?",
+    "rank": 3
+   },
+   {
+    "q": "I changed my mind a week after installation, can I get everything back?",
+    "rank": 5
+   },
+   {
+    "q": "Someone called asking for my password, is that you?",
+    "rank": 2
+   },
+   {
+    "q": "How do I add an extra login code to my account?",
+    "rank": 5
+   },
+   {
+    "q": "How can I speed up my refund?",
+    "rank": 2
+   },
+   {
+    "q": "How do I verify my account for a refund?",
+    "rank": 2
+   }
+  ],
+  "flagged_chunks": 1
+ },
+ "cache_cosine": {
+  "BAAI/bge-small-en-v1.5": {
+   "diff_nn_median": 0.728,
+   "diff_max": 0.831,
+   "max_pair": [
+    "How can I find which queries take the most total time?",
+    "How do I see the real time spent in each step of a query plan?"
+   ],
+   "same_meaning_en_vi_median": 0.615,
+   "same_min": 0.421,
+   "over_0.9_diff": 0,
+   "over_0.8_diff": 3
+  },
+  "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": {
+   "diff_nn_median": 0.448,
+   "diff_max": 0.714,
+   "max_pair": [
+    "What is the biggest table PostgreSQL can store?",
+    "When does PostgreSQL move large values out of the table row?"
+   ],
+   "same_meaning_en_vi_median": 0.838,
+   "same_min": 0.511,
+   "over_0.9_diff": 0,
+   "over_0.8_diff": 0
+  }
+ }
+}
